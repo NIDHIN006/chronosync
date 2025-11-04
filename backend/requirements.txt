@@ -1,0 +1,28 @@
+fastapi==0.115.2
+uvicorn[standard]==0.30.6
+sqlmodel==0.0.22
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+python-jose[cryptography]==3.3.0
+python-multipart==0.0.9
+pydantic==2.9.2
+pydantic-settings==2.6.1
+# Use NumPy 1.26.x for TF 2.16 compatibility and Windows wheels
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.11.4
+joblib==1.4.2
+scikit-learn==1.5.2
+# Model runtimes (Windows-friendly pins)
+tensorflow==2.16.2
+# Align Keras and ml-dtypes with TF 2.16
+keras==3.3.3
+ml-dtypes==0.3.2
+torch==2.4.1
+# onnx removed to avoid ml-dtypes>=0.5 constraint; keep runtime only
+onnxruntime==1.19.2
+# Sleep metrics & EDF support
+mne==1.7.1
+yasa==0.6.3
+requests==2.32.3
+
